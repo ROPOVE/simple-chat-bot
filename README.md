@@ -9,7 +9,7 @@ It can:
 
 - greet the user
 - ask for their name
-- guess their age using remainders
+- guess their age
 - count up to a number chosen by the user
 - ask a multiple-choice question
 - end with a closing message
